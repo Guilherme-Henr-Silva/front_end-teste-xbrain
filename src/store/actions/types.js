@@ -1,0 +1,4 @@
+export const SET_CART_QUANTITY = 'SET_CART_QUANTITY';
+export const RESET_CART = 'RESET_CART';
+export const COMPLETE_ORDER = 'COMPLETE_ORDER';
+export const CLEAR_ORDER = 'CLEAR_ORDER';
