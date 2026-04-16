@@ -10,13 +10,13 @@ import chargerImage from '../../design/img/produto-08.jpeg';
 export const PRODUCTS = [
   {
     id: 'airpods',
-    name: 'AirPods Apple Fones de ouvido',
+    name: 'Apple AirPods',
     price: 1499,
     image: airpodsImage,
   },
   {
     id: 'iphone-case',
-    name: 'Capa de silicone para iPhone 8/7 cor Areia - rosa',
+    name: 'Capa de silicone para iPhone cor Rosa',
     price: 299,
     image: caseImage,
   },
@@ -28,31 +28,31 @@ export const PRODUCTS = [
   },
   {
     id: 'magic-mouse',
-    name: 'Magic Mouse 2 - Prateado',
+    name: 'Magic Mouse',
     price: 549,
     image: mouseImage,
   },
   {
     id: 'watch',
-    name: 'Caixa prateada de alumínio com pulseira esportiva branca',
+    name: 'Apple Watch',
     price: 2899,
     image: watchImage,
   },
   {
     id: 'lightning-cable',
-    name: 'Cabo de lightning para USB (1m)',
+    name: 'Cabo de carregamento Iphone',
     price: 149,
     image: cableImage,
   },
   {
     id: 'keyboard',
-    name: 'Smart Keyboard para iPad Pro 12,9 polegadas - inglês (EUA)',
+    name: 'Smart Keyboard para iPad',
     price: 1099,
     image: keyboardImage,
   },
   {
     id: 'charger',
-    name: 'Carregador USB de 5W Apple',
+    name: 'Fonte de carregador Apple',
     price: 149,
     image: chargerImage,
   },
